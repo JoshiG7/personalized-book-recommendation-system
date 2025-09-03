@@ -1,0 +1,14 @@
+:root {
+  margin-left: -2vh;
+  margin-right: -2vh;
+  padding: 0;
+  background: #f0f2f5; /* or your custom image */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  overflow-x: hidden;
+}
+main{
+  background: url('assets/books.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
